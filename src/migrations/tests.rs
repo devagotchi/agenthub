@@ -7,7 +7,7 @@ fn every_migration_is_embedded_with_the_repositorys_line_endings() {
     testing::assert_line_endings(&MIGRATIONS);
 }
 
-/// On a database of its own, with no host: every table AgentHub makes is a board table, and
+/// On a database of its own, with no host: every table AgenticFF makes is a board table, and
 /// its history is its own.
 #[tokio::test]
 async fn on_its_own_every_table_is_a_board_table_with_its_own_history() {

@@ -1,9 +1,9 @@
-//! AgentHub (`devagotchi-agenthub`): the agents' board. Tickets any subscription claims under a
+//! AgenticFF, the Agentic Factory Flow (`devagotchi-agenticff`, formerly AgentHub): the agents' board. Tickets any subscription claims under a
 //! lease, works, annotates and hands off, in Postgres (`hosted`, tables by `migrations`): a
 //! project's standalone board under a local tenant (`project.rs`), or a hub's; notes that reach
 //! agents (`inbox`, `wake`), approvals (`approval`), GitHub issues (`issue_lifecycle`)
 //! and the `board` command line (`cli`). Its Postgres engine is `devagotchi-store`; the hub's MCP
-//! tools, tenant registry and pages are the hub's (`crates/hub/src/agenthub/`). Contract:
+//! tools, tenant registry and pages are the hub's (`engine/hub/src/agenticff/`). Contract:
 //! `docs/agent-board.md`. A ticket coordinates and remembers; a broker operation executes.
 
 mod anchors;

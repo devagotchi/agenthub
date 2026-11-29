@@ -208,7 +208,7 @@ async fn a_hosted_board_approves_a_kind_ahead_of_time() {
         .unwrap();
 }
 
-/// A note reaching who it is for on a hosted board (`agenthub::inbox`).
+/// A note reaching who it is for on a hosted board (`agenticff::inbox`).
 #[tokio::test(flavor = "multi_thread", worker_threads = 2)]
 async fn a_hosted_board_delivers_a_note_once() {
     let test = or_skip!(super::postgres());

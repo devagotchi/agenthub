@@ -137,7 +137,7 @@ mod standing;
 mod updates;
 mod workload_reads;
 
-/// A new database on the test Postgres with AgentHub's tables, or `None` without one.
+/// A new database on the test Postgres with AgenticFF's tables, or `None` without one.
 pub(super) async fn postgres() -> Option<devagotchi_store::testing::TestStore> {
     devagotchi_store::testing::postgres_with(&[&crate::migrations::MIGRATIONS]).await
 }

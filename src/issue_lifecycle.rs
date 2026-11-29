@@ -1,6 +1,6 @@
 //! GitHub issues on the board: the records a hub keeps for an issue a ticket follows, and the
 //! checks every delivery and context write passes. The signed webhook and its routes are the
-//! hub's (`crates/hub/src/agenthub/issue_lifecycle.rs`).
+//! hub's (`engine/hub/src/agenticff/issue_lifecycle.rs`).
 
 use devagotchi_contracts::{BridgeError, BridgeResult};
 use schemars::JsonSchema;

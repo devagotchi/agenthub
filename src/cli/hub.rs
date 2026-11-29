@@ -1,5 +1,5 @@
 //! The hub the command line reaches as the signed-in account: what `board bind` asks and a
-//! bound project's commands run on (B11). AgentHub defines it and the host gives it: the
+//! bound project's commands run on (B11). AgenticFF defines it and the host gives it: the
 //! `devagotchi` binary passes the hub's account client (`account.json`, the device sign-in).
 //! Without one, a bound project is refused as not signed in.
 

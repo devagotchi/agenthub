@@ -1,6 +1,6 @@
 [package]
-name = "devagotchi-agenthub"
-description = "AgentHub: the agents' board - tickets claimed under a lease, worked, annotated and handed off - in Postgres, with its events exported to ClickHouse when there is one"
+name = "devagotchi-agenticff"
+description = "AgenticFF, the Agentic Factory Flow: the agents' board - tickets claimed under a lease, worked, annotated and handed off - in Postgres, with its events exported to ClickHouse when there is one"
 version = "0.1.0"
 edition = "2024"
 # sqlx 0.9 sets the floor; the pinned toolchain in rust-toolchain.toml is what builds.
@@ -16,12 +16,12 @@ unsafe_code = "deny"
 all = "warn"
 
 [lib]
-name = "devagotchi_agenthub"
+name = "devagotchi_agenticff"
 path = "src/lib.rs"
 
 # Built from Devagotchi's repository: its error type, the names an AI client is known by, and
 # the Postgres engine. Inside Devagotchi's workspace (this repository as its submodule at
-# crates/agenthub) its root Cargo.toml patches these to its own crates.
+# agenticff) its root Cargo.toml patches these to its own crates.
 [dependencies]
 devagotchi-contracts = { git = "https://github.com/devagotchi/devagotchi", rev = "30ede402ca7d61b689f1a20ee364d69206f0ee98" }
 # A note for "codex" also reaches the names a client is known by (`inbox.rs`).

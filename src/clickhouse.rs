@@ -1,7 +1,7 @@
-//! AgentHub's board events in ClickHouse, for statistics (ADR 0001, increment 115).
+//! AgenticFF's board events in ClickHouse, for statistics (ADR 0001, increment 115).
 //!
 //! Postgres stays the board of record. Every board mutation commits a row to its
-//! `board_outbox` in the same transaction (`agenthub::hosted`); this exporter sends the rows
+//! `board_outbox` in the same transaction (`agenticff::hosted`); this exporter sends the rows
 //! that wait to ClickHouse over its HTTP interface and marks them delivered once
 //! ClickHouse has taken them. Delivery is at least once: a send whose answer is lost is sent
 //! again, and the table (`ReplacingMergeTree` ordered by tenant, board and event id) keeps
@@ -23,7 +23,7 @@ use serde_json::{Value, json};
 
 use devagotchi_store::{Store, transaction};
 
-/// Where AgentHub exports its board events for statistics.
+/// Where AgenticFF exports its board events for statistics.
 #[derive(Debug, Clone, serde::Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct ClickHouseConfig {
@@ -553,7 +553,7 @@ pub async fn resend(store: &Store) -> BridgeResult<i64> {
 }
 
 /// One outbox row as a JSONEachRow line. A board event's payload is the event itself
-/// (`agenthub::Event`); anything else (an import's receipt) keeps its kind as the action.
+/// (`agenticff::Event`); anything else (an import's receipt) keeps its kind as the action.
 #[allow(clippy::too_many_arguments)]
 pub fn row(
     tenant_id: &str,
