@@ -1,6 +1,6 @@
-//! A recipient's position on a hosted board (`agenthub::inbox`): one row of `board_settings`,
+//! A recipient's position on a hosted board (`agenticff::inbox`): one row of `board_settings`,
 //! read with the addressed notes and written in the same transaction. Beside it, the board's
-//! webhooks (`agenthub::wake`), another row, read and changed in one transaction.
+//! webhooks (`agenticff::wake`), another row, read and changed in one transaction.
 
 use crate::chain::actions;
 use devagotchi_contracts::BridgeResult;

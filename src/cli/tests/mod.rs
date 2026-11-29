@@ -1,6 +1,6 @@
 //! The command line on a project's standalone board (ADR 0002): every command, its exit codes and
 //! `next` hints, the hook pack. A bound project's commands are the same over a hub's board
-//! (`crates/hub`, `agenthub/tests.rs`, `mod bound`).
+//! (`engine/hub`, `agenticff/tests`, `mod bound`).
 
 use std::{cell::RefCell, ffi::OsString, path::Path};
 

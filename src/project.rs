@@ -1,6 +1,6 @@
 //! A project's standalone board (ADR 0002, ADR 0005): `<project>/.devagotchi/config.json` names
 //! the project, the prefix its ids carry, the hub it is bound to, if any, and the Postgres its
-//! board is in, when the project names one. The board itself is AgentHub's tables
+//! board is in, when the project names one. The board itself is AgenticFF's tables
 //! (`migrations/`) in that Postgres, under one fixed local tenant, the project's name its id.
 
 use std::path::Path;
@@ -132,7 +132,7 @@ pub fn storage_url(env: Option<&str>, configured: Option<&str>) -> BridgeResult<
 }
 
 /// The board of `project` in the Postgres at `url`, under the local tenant, its tables brought
-/// up to date with AgentHub's migrations. With `create` it is made if it is not there yet
+/// up to date with AgenticFF's migrations. With `create` it is made if it is not there yet
 /// (`board init`); without, a board nobody made is `no_board`.
 pub async fn open_board(url: &str, project: &str, create: bool) -> BridgeResult<Board> {
     if !valid_name(project) {

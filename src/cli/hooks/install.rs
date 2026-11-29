@@ -55,7 +55,7 @@ pub fn codex_hooks() -> String {
     .expect("hooks json")
 }
 
-/// The hooks the `devagotchi-agenthub` plugin ships (`plugins/devagotchi-agenthub/hooks/hooks.json`,
+/// The hooks the `devagotchi-agenticff` plugin ships (`plugins/devagotchi-agenticff/hooks/hooks.json`,
 /// held to this by a test): the same four as [`claude_code_hooks`], for whichever client runs
 /// the plugin (`--as auto`), and silent in a project with no board (`--if-board`).
 pub fn plugin_hooks() -> String {
